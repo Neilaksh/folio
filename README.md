@@ -7,6 +7,8 @@
 - Watches the folders you choose, so new books appear automatically.
 - Sorts your books into collections, authors, series and reading status.
 - Shows your library as covers or a list, with search and sorting.
+- Lets you pause a book and pick it up again where you left off.
+- Has a floating navigation bar of frosted glass, with everything close at hand.
 
 **Reading**
 - Turn pages or scroll, with six page colours and adjustable text.
@@ -26,7 +28,7 @@
 **Backup and updates**
 - Backs up to a folder you choose, to a file, or through Android's own backup.
 - Checks GitHub for new versions.
-- Works both ways with Hardcover, if you connect it: books you start, pause or finish are marked there, and changes you make there can come back to Folio.
+- Works both ways with Hardcover, if you connect it: books you start, pause or finish are marked there, and changes you make there can come back to Folio. It can also send your progress at every 10%.
 
 **Details:** needs Android 14 or newer. It's made for phones, and the download is about 17 MB.
 
