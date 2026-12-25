@@ -26,7 +26,7 @@
 **Backup and updates**
 - Backs up to a folder you choose, to a file, or through Android's own backup.
 - Checks GitHub for new versions.
-- Can mark the books you start and finish on Hardcover, if you connect it.
+- Works both ways with Hardcover, if you connect it: books you start, pause or finish are marked there, and changes you make there can come back to Folio.
 
 **Details:** needs Android 14 or newer. It's made for phones, and the download is about 17 MB.
 
