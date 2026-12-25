@@ -1,7 +1,32 @@
 # Folio
 
-A book reader for Android 14 and newer. It reads EPUB, PDF, CBZ and CBR files from folders on your phone.
+**Folio is a calm, dark book and comic reader for Android. It reads the files you already own, with no account and no ads.**
 
-New versions are published under **Releases**. Folio's settings can check for them and install them.
+**Books and library**
+- Opens EPUB books and CBZ and CBR comics.
+- Watches the folders you choose, so new books appear automatically.
+- Sorts your books into collections, authors, series and reading status.
+- Shows your library as covers or a list, with search and sorting.
+
+**Reading**
+- Turn pages or scroll, with six page colours and adjustable text.
+- Fill Screen gives the text the whole display.
+- Comics have double-tap zoom, a choice of reading direction and a scroll mode for long strips.
+- Shows the page number, pages done in the chapter and time left.
+
+**Words and notes**
+- Hold a word for its English dictionary meaning, or to copy, translate, share or look it up online.
+- Highlights, notes and bookmarks are kept together, and you can search and share them.
+- You can also search inside a book.
+
+**Reading stats**
+- Tracks reading time, pages read and a daily goal.
+- Time with the screen off isn't counted, and neither are pages you skip.
+
+**Backup and updates**
+- Backs up to a folder you choose, to a file, or through Android's own backup.
+- Checks GitHub for new versions.
+
+**Details:** needs Android 14 or newer. It's made for phones, and the download is about 17 MB.
 
 The built-in English dictionary is WordNet 3.1, Princeton University.
