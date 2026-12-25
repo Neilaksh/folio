@@ -26,6 +26,7 @@
 **Backup and updates**
 - Backs up to a folder you choose, to a file, or through Android's own backup.
 - Checks GitHub for new versions.
+- Can mark the books you start and finish on Hardcover, if you connect it.
 
 **Details:** needs Android 14 or newer. It's made for phones, and the download is about 17 MB.
 
